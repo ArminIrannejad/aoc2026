@@ -1,0 +1,18 @@
+# GHC build artifacts
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+*.p_hi
+*.p_o
+*.hie
+*_stub.h
+*.exe
+
+# Per-day executables (e.g. day01/day01)
+/day[0-9][0-9]/day[0-9][0-9]
+
+# Cabal and Stack build directories
+/dist/
+/dist-newstyle/
+/.stack-work/
